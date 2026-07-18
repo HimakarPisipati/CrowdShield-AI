@@ -1,0 +1,24 @@
+{
+    "dataset": "UMN",
+    "timestamp": 1784310165.3096066,
+    "total_videos_processed": 2,
+    "average_fps": 3.865,
+    "videos": [
+        {
+            "file": "2010-291_l.avi",
+            "frames_processed": 108,
+            "fps": 3.11,
+            "max_density": 2.07,
+            "panic_detected": true,
+            "panic_frames": 20
+        },
+        {
+            "file": "2014-140_l.avi",
+            "frames_processed": 172,
+            "fps": 4.62,
+            "max_density": 3.27,
+            "panic_detected": true,
+            "panic_frames": 36
+        }
+    ]
+}

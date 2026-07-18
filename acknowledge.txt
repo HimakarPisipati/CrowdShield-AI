@@ -1,0 +1,79 @@
+CROWDSHIELD AI - COPYRIGHT ACKNOWLEDGEMENTS
+
+This project ("CrowdShield AI") relies on several open-source libraries, frameworks, and models. To comply with their respective licenses and to acknowledge the incredible work of the open-source community, the following copyright notices and licenses are hereby acknowledged:
+
+--------------------------------------------------------------------------------
+1. Ultralytics YOLO (yolo11s.pt)
+--------------------------------------------------------------------------------
+Copyright (c) Ultralytics
+License: GNU Affero General Public License v3.0 (AGPL-3.0)
+URL: https://github.com/ultralytics/ultralytics
+Acknowledgment: The YOLO model used for real-time person detection is developed and maintained by Ultralytics.
+
+--------------------------------------------------------------------------------
+2. OpenCV (Open Source Computer Vision Library)
+--------------------------------------------------------------------------------
+Copyright (c) OpenCV team and contributors
+License: Apache License 2.0
+URL: https://opencv.org/
+Acknowledgment: Used for image processing, frame manipulation, and video capture.
+
+--------------------------------------------------------------------------------
+3. React
+--------------------------------------------------------------------------------
+Copyright (c) Meta Platforms, Inc. and affiliates.
+License: MIT License
+URL: https://react.dev/
+Acknowledgment: The frontend user interface is built using React.
+
+--------------------------------------------------------------------------------
+4. FastAPI
+--------------------------------------------------------------------------------
+Copyright (c) Sebastián Ramírez
+License: MIT License
+URL: https://fastapi.tiangolo.com/
+Acknowledgment: The high-performance backend API and WebSocket server are built using FastAPI.
+
+--------------------------------------------------------------------------------
+5. Tailwind CSS
+--------------------------------------------------------------------------------
+Copyright (c) Tailwind Labs, Inc.
+License: MIT License
+URL: https://tailwindcss.com/
+Acknowledgment: Utility-first CSS framework used for frontend styling.
+
+--------------------------------------------------------------------------------
+6. Vite
+--------------------------------------------------------------------------------
+Copyright (c) Evan You and Vite contributors
+License: MIT License
+URL: https://vitejs.dev/
+Acknowledgment: Next-generation frontend tooling used as the build tool and development server.
+
+--------------------------------------------------------------------------------
+7. Lucide Icons (lucide-react)
+--------------------------------------------------------------------------------
+Copyright (c) Lucide Contributors
+License: ISC License
+URL: https://lucide.dev/
+Acknowledgment: SVG icon library used throughout the frontend UI.
+
+--------------------------------------------------------------------------------
+8. Recharts
+--------------------------------------------------------------------------------
+Copyright (c) Recharts Group
+License: MIT License
+URL: https://recharts.org/
+Acknowledgment: A composable charting library built on React components used for the dashboard analytics.
+
+--------------------------------------------------------------------------------
+9. SQLite
+--------------------------------------------------------------------------------
+License: Public Domain
+URL: https://www.sqlite.org/
+Acknowledgment: Used as the embedded database for storing historical metrics and settings.
+
+--------------------------------------------------------------------------------
+Disclaimer
+--------------------------------------------------------------------------------
+All trademarks, logos, and brand names are the property of their respective owners. All company, product and service names used in this project are for identification purposes only. Use of these names, trademarks and brands does not imply endorsement.

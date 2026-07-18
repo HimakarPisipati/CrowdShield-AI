@@ -1,0 +1,24 @@
+{
+    "dataset": "MOT20",
+    "timestamp": 1784092392.9234579,
+    "total_videos_processed": 2,
+    "average_fps": 7.43,
+    "videos": [
+        {
+            "file": "%06d.jpg",
+            "frames_processed": 300,
+            "fps": 7.4,
+            "max_density": 0.45,
+            "panic_detected": false,
+            "panic_frames": 0
+        },
+        {
+            "file": "%06d.jpg",
+            "frames_processed": 300,
+            "fps": 7.46,
+            "max_density": 0.7,
+            "panic_detected": false,
+            "panic_frames": 0
+        }
+    ]
+}
