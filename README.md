@@ -76,17 +76,10 @@ CrowdShield AI actively analyzes video feeds to calculate crowd density, speed, 
 
 ---
 
-## 📸 Screenshots & Demo
-
-### Live Demo
-<!-- ![Demo GIF](docs/demo.gif) -->
-*(Demo GIF Placeholder: Watch the system in action here)*
+## 📸 Screenshots
 
 <details>
 <summary>Click to view Application Screenshots</summary>
-
-### Landing Page
-<!-- ![Landing Page](docs/landing.png) -->
 
 ### Dashboard
 <!-- ![Dashboard](docs/dashboard.png) -->
@@ -102,9 +95,6 @@ CrowdShield AI actively analyzes video feeds to calculate crowd density, speed, 
 
 ### Heatmap
 <!-- ![Heatmap](docs/heatmap.png) -->
-
-### Alerts
-<!-- ![Alerts](docs/alerts.png) -->
 
 ### Settings & History
 <!-- ![Settings](docs/settings.png) -->
